@@ -8,9 +8,9 @@ local config = wezterm.config_builder()
 
 -- apply config choices
 
-config.font = wezterm.font("Fira Code", { weight = "Regular", stretch = "Normal", italic = false })
+config.font = wezterm.font("Maple Mono", { weight = "Regular", stretch = "Normal", italic = false })
 config.font_size = 12
-config.line_height = 1.4
+config.line_height = 1.5
 
 config.hide_tab_bar_if_only_one_tab = true
 config.window_decorations = "RESIZE"
@@ -28,6 +28,8 @@ config.use_resize_increments = true
 config.window_decorations = "RESIZE"
 
 wezterm.plugin.require("https://github.com/nekowinston/wezterm-bar").apply_to_config(config, {
+	-- max_fps = 120,
+	-- front_end = "OpenGL",
 	position = "bottom",
 	max_width = 32,
 	dividers = "slant_right", -- or "slant_left", "arrows", "rounded", false
@@ -59,7 +61,7 @@ wezterm.plugin.require("https://github.com/nekowinston/wezterm-bar").apply_to_co
 		format = "%H:%M", -- use https://wezfurlong.org/wezterm/config/lua/wezterm.time/Time/format.html
 	},
 })
-config.color_scheme = "Catppuccin Mocha"
+config.color_scheme = "Catppuccin Macchiato"
 
 resize.remember_resize()
 

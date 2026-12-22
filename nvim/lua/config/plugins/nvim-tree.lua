@@ -15,10 +15,12 @@ return {
 			},
 			-- change folder arrow icons
 			renderer = {
+				-- highlight_diagnostics = "name",
 				indent_markers = {
 					enable = true,
 				},
 				icons = {
+					-- diagnostics_placement = "before",
 					glyphs = {
 						folder = {
 							arrow_closed = "⇀",
